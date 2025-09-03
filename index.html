@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edge Impulse WASM Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 30px; }
+    #preview, #webcam, #canvas { max-width: 300px; margin: 10px; display: block; }
+    #result { white-space: pre-wrap; text-align: left; margin: 20px auto; width: 320px; }
+  </style>
+</head>
+<body>
+  <h2>🌐 Edge Impulse WASM Classifier</h2>
+
+  <!-- File Upload -->
+  <input type="file" id="upload" accept="image/*">
+  <img id="preview" style="display:none;" />
+
+  <!-- Webcam -->
+  <video id="webcam" autoplay playsinline></video>
+  <button id="capture">📸 Capture & Predict</button>
+  <canvas id="canvas" style="display:none;"></canvas>
+
+  <!-- Prediction Result -->
+  <h3>Result:</h3>
+  <pre id="result"></pre>
+
+  <!-- Load Edge Impulse model -->
+  <script src="model.ei.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
